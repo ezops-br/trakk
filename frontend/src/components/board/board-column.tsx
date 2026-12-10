@@ -113,7 +113,9 @@ export function BoardColumn({
             ))}
             {tickets.length === 0 && (
               <p className="px-1 py-4 text-center font-body text-[13px] text-trakk-text-secondary">
-                No tickets
+                {hasActiveFilters && totalCount > 0
+                  ? 'No matching tickets'
+                  : 'No tickets yet'}
               </p>
             )}
           </div>
